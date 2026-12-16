@@ -1,0 +1,14 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Khatri;Pankaj;;;
+FN:Pankaj Khatri
+ORG:QMITRA
+TITLE:Founder & App Developer
+TEL;TYPE=CELL,VOICE:+917069785900
+item1.TEL;TYPE=CELL,VOICE:+919601017705
+item1.X-ABLabel:WhatsApp
+EMAIL;TYPE=INTERNET,HOME:khatrip.009@gmail.com
+EMAIL;TYPE=INTERNET,WORK:info@qmitra.online
+URL;TYPE=WORK:https://contact.qmitra.online
+NOTE:QMITRA - Restaurant POS, queue and waiting management, WhatsApp Business management and CRM, and customized business software solutions.
+END:VCARD
