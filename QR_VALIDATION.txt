@@ -1,0 +1,3 @@
+QR target: https://wa.me/919601017705
+Validation: QR image generated and decoded successfully with OpenCV QRCodeDetector.
+Note: This verifies QR encoding, not that the destination WhatsApp number is active.
